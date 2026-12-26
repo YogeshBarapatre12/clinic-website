@@ -1,16 +1,40 @@
-# React + Vite
+# City Care Clinic — Sample Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**🌐 Live site: https://yogeshbarapatre12.github.io/clinic-website/**
 
-Currently, two official plugins are available:
+A sample, single-page clinic website built to show doctors in Nagpur how a clinic
+can display its details online. **This is a demo — every name, doctor, phone number,
+registration number and rate is invented. It is not government approved.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- One-page layout: header, about, doctors, timings, rate list, appointment, location, footer
+- **Three languages**: English, Hindi, Marathi (switch in the header)
+- **Rate list** with live search and a category filter
+- **Appointment form** that opens WhatsApp with a ready-made message (saves nothing)
+- Call and Map buttons
+- Responsive — works on phone and laptop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech
 
-## Expanding the Oxlint configuration
+- React (JavaScript) + Vite
+- Plain CSS (CSS variables for theming)
+- No backend, database or login
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build for production
+
+```bash
+npm run build
+```
+
+## Hosting
+
+The source lives on the `main` branch; the built site is published to the
+`gh-pages` branch, which GitHub Pages serves at the live URL above.
